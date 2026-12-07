@@ -1,0 +1,56 @@
+/* Pengaturan huruf dan jarak halaman */
+body { font-family: Arial, sans-serif; font-size: 13px; margin: 20px 40px; color: #222; }
+
+/* Kop halaman rata tengah */
+.kop { text-align: center; }
+
+/* Judul aplikasi dan nama sekolah */
+.kop h2, .kop h3 { margin: 2px 0; font-size: 14px; }
+
+/* Alamat sekolah ukuran kecil */
+.kop p { font-size: 10px; margin: 2px 0; }
+
+/* Garis pemisah dobel (tebal dan tipis) */
+hr { border: 0; border-top: 5px double #000; margin: 6px 0 20px; }
+
+/* Form berada di tengah halaman */
+.form { width: 225px; margin: 0 auto 30px; }
+
+/* Label tampil di atas kotak input */
+.form label { display: block; margin-top: 8px; font-size: 11px; }
+
+/* Kotak input selebar form */
+.form input { width: 100%; box-sizing: border-box; padding: 4px; border: 1px solid #999; }
+
+/* Tombol tambah data warna hijau */
+.form button { margin-top: 12px; padding: 5px 12px; background: #4caf50; color: white; border: 0; border-radius: 3px; cursor: pointer; }
+
+/* Tabel selebar halaman */
+table { width: 100%; border-collapse: collapse; font-size: 11px; }
+
+/* Tabel detail tidak selebar halaman dan hurufnya lebih besar */
+table.kecil { width: auto; font-size: 14px; }
+
+/* Isi sel tabel dengan garis tipis di semua sisi */
+th, td { padding: 5px 8px; text-align: left; border: 1px solid #ddd; }
+
+/* Header tabel berlatar abu */
+th { background: #f2f2f2; }
+
+/* Warna tulisan lulus */
+.hijau { color: green; }
+
+/* Warna tulisan tidak lulus */
+.merah { color: red; }
+
+/* Wadah gelembung nilai tertinggi dan terendah */
+.info { margin-top: 15px; }
+
+/* Bentuk gelembung (bulat lonjong) */
+.gelembung { display: inline-block; padding: 8px 18px; border-radius: 30px; margin-right: 10px; }
+
+/* Gelembung nilai tertinggi warna hijau */
+.tinggi { background: #dcfce7; color: #166534; }
+
+/* Gelembung nilai terendah warna oranye */
+.rendah { background: #ffedd5; color: #9a3412; }
